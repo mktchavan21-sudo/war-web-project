@@ -36,3 +36,6 @@ steps:
     command: 'buildAndPush'
     Dockerfile: '**/Dockerfile'
 
+
+    
+
